@@ -30,22 +30,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,529 · **Forks**: 135 · **Open issues**: 7,702 · **Contributors**: 53
+- **Stars**: 2,528 · **Forks**: 135 · **Open issues**: 7,702 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 27 · **Open PRs**: 1 · **Closed issues**: 6884 · **Open issues**: 818 · **Commits**: 80
+- **Releases**: 0 · **Merged PRs**: 27 · **Open PRs**: 1 · **Closed issues**: 6885 · **Open issues**: 817 · **Commits**: 80
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 90d | 2026-08-30 | 0 | 0 | 0 | 0 | 4 | 0 |
-| last180d | 2026-06-01 | 0 | 0 | 0 | 0 | 6 | 0 |
-| 360d | 2025-12-03 | 0 | 0 | 0 | 20 | 27 | 0 |
-| last720d | 2024-12-08 | 0 | 1 | 1 | 136 | 208 | 4 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 90d | 2026-08-31 | 0 | 0 | 0 | 0 | 4 | 0 |
+| last180d | 2026-06-02 | 0 | 0 | 0 | 0 | 6 | 0 |
+| 360d | 2025-12-04 | 0 | 0 | 0 | 21 | 26 | 0 |
+| last720d | 2024-12-09 | 0 | 1 | 1 | 136 | 206 | 4 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for for-mac lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:41:40Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:13:11Z._
