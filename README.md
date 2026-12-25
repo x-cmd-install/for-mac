@@ -12,16 +12,6 @@ Bug reports for Docker Desktop for Mac
 x install for-mac
 ```
 
-## OpenSSF Scorecard
-
-Overall score: **3.5 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (2/10) — Found 6/21 approved changesets -- score normalized to 2
-- **Dangerous-Workflow** (-1/10) — no workflows found
-- **Maintained** (0/10) — 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
-
 ## Source
 
 - **Upstream**: <https://github.com/docker/for-mac>
@@ -40,12 +30,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 4 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 4 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 8 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 0 | 21 | 24 | 0 |
-| last720d | 2025-01-03 | 0 | 1 | 1 | 129 | 199 | 4 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 4 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 4 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 8 | 0 |
+| 360d | 2025-12-30 | 0 | 0 | 0 | 21 | 23 | 0 |
+| last720d | 2025-01-04 | 0 | 1 | 1 | 129 | 199 | 4 |
 
 ## Improve this data
 
@@ -56,4 +46,4 @@ Install metadata for for-mac lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:55:17Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:48:15Z._
